@@ -1,6 +1,7 @@
 
 # Sales Data Analysis Project – Nexlevr Beginner Data Analyst Track
 ### NexLevr – Data Analyst Training | Quest 1
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/imanz95/Nexlevr-Quest-1-Sales-Data-Analysis/blob/main/notebooks/Online_Retail_analysis.ipynb)
 
 ## Project Overview
 This project focuses on exploring and analyzing an online retail dataset to identify sales trends, top-performing products, and customer purchasing behavior.

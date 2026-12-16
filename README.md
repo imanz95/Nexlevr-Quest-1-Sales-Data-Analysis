@@ -69,6 +69,28 @@ Analyzed customer purchasing frequency using available Customer IDs.
 - Repeat buyers: 2,845.
 - Repeat buyer percentage: 65.58%.
 
+## How to Run
+
+1. Clone or download this repository.
+2. Make sure Python is installed.
+3. Install the required libraries:
+
+   ```bash
+   pip install pandas openpyxl jupyter
+   ```
+
+4. Extract the original dataset from `data/raw/Online Retail.zip`.
+5. Open `notebooks/Online_Retail_analysis.ipynb` using Jupyter Notebook or Google Colab.
+6. Update the dataset file path if necessary.
+7. Run all notebook cells from top to bottom.
+
+## Notes
+
+- The original dataset is stored in `data/raw/`.
+- The cleaned dataset is available in `data/processed/`.
+- Excel analysis results are available in `reports/`.
+- The analysis uses country-level data because the original dataset does not contain a region column.
+
 ## Repository Structure
 
 ```text
